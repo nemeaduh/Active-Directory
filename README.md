@@ -21,6 +21,20 @@ troubleshooting and enterprise IT support.
 - Simulate employee onboarding and offboarding
 - Explore hybrid identity with Microsoft Entra ID
 
+```mermaid
+flowchart TD
+    A[Microsoft Entra ID]
+    B[Entra Connect Server]
+    C[Active Directory Domain Controller]
+    D[Windows 11 Client]
+    E[IT Administration]
+
+    A <-->|Identity Synchronization| B
+    B <--> C
+    C --> D
+    C --> E
+```
+
 ## Technologies and Tools
 
 | Technology | Purpose |
