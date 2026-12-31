@@ -102,7 +102,7 @@ were correctly provisioned.
 | Initial Network Adapter | NAT |
 | Hypervisor | Oracle VirtualBox |
 
-![DC01 Configuration Summary](screenshots/04-full-dc-detail.webp)
+![DC01 Configuration Summary](https://github.com/nemeaduh/Active-Directory/blob/main/00-environment-setup/screenshots/04-full-dc-detail.png)
 
 *Figure 4: Final DC01 virtual machine configuration.*
 
