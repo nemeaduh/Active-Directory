@@ -1,14 +1,70 @@
-# Environment Setup
 
-## Objective
+# 00 - Lab Environment Setup
 
-Configure the virtual lab environment for
-Active Directory administration.
+## Overview
 
-## Tools and Technologies
+This module covers the preparation and configuration
+of a virtualized enterprise IT infrastructure
+environment using Oracle VirtualBox and Windows Server.
+
+## Objectives
+
+- Configure a virtualized lab environment.
+- Install Windows Server.
+- Configure virtual network adapters.
+- Establish network connectivity.
+- Prepare the server for Active Directory deployment.
+
+## Technologies Used
 
 - Oracle VirtualBox
 - Windows Server
-- Windows Client
 - PowerShell
 - MobaXterm
+- Remote Desktop Protocol (RDP)
+
+## Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Hypervisor | Oracle VirtualBox |
+| Server OS | Windows Server |
+| Domain | bootcamp.local |
+| Network Adapter 1 | To be documented |
+| Network Adapter 2 | To be documented |
+
+## Implementation
+
+### Step 1 - VirtualBox Installation
+
+### Step 2 - Virtual Machine Creation
+
+### Step 3 - Windows Server Installation
+
+### Step 4 - Network Adapter Configuration
+
+### Step 5 - Network Connectivity Verification
+
+### Step 6 - Remote Server Administration
+
+## Troubleshooting
+
+Document issues encountered during the environment
+setup, their root causes and resolutions.
+
+## Validation and Results
+
+Document the successful configuration and
+connectivity tests performed.
+
+## Skills Demonstrated
+
+- Virtualization
+- Windows Server Administration
+- Network Configuration
+- Technical Troubleshooting
+- Remote Administration
+
+---
+
+[Return to Main Project](../README.md)
