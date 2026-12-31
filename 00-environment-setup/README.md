@@ -60,7 +60,7 @@ parameters:
 - Installation Media: Windows Server 2022 Evaluation ISO
 - Installation Method: Manual Installation
 
-![DC01 Name and ISO Configuration](screenshots/01-dc01-name-iso.webp)
+![DC01 Name and ISO Configuration](https://github.com/nemeaduh/Active-Directory/blob/main/00-environment-setup/screenshots/01-dc01-name-iso.png)
 
 *Figure 1: DC01 virtual machine creation and ISO selection.*
 
