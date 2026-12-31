@@ -36,14 +36,14 @@ environment using Oracle VirtualBox and Windows Server.
 ## Implementation
 
 ### Step 1 - VirtualBox Installation
-- # Software	Download
+- #### Software	Download
 - Oracle VirtualBox	Download
 - Windows Server 2022	Microsoft Evaluation Center
 - Windows 11	Microsoft ISO Download
 - MobaXterm Download
   
 ### Step 2 - Virtual Machine Creation
-- # Step 2 — Create your domain controller VM
+- #### Create your domain controller VM
 - Open VirtualBox Manager and click New.
 
 
