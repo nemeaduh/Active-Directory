@@ -80,7 +80,7 @@ Created a dynamically allocated virtual hard disk
 with a maximum capacity of 60 GB using the
 VirtualBox Disk Image (VDI) format.
 
-![Virtual Hard Disk Configuration](screenshots/03-dc01-virtualHD.webp)
+![Virtual Hard Disk Configuration](https://github.com/nemeaduh/Active-Directory/blob/main/00-environment-setup/screenshots/03-dc01-virtualHD.png)
 
 *Figure 3: Virtual hard disk provisioning.*
 
