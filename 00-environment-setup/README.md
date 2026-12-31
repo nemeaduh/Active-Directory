@@ -70,7 +70,7 @@ Allocated 8000 MB of RAM and 2 virtual CPUs to
 support Windows Server and the planned Active
 Directory Domain Services deployment.
 
-![Memory and CPU Configuration](screenshots/02-dc-ram-cpu.webp)
+![Memory and CPU Configuration](https://github.com/nemeaduh/Active-Directory/blob/main/00-environment-setup/screenshots/02-dc-ram-cpu.png)
 
 *Figure 2: Memory and processor allocation.*
 
