@@ -45,7 +45,7 @@ environment using Oracle VirtualBox and Windows Server.
 ### Step 2 - Virtual Machine Creation
 #### Create your domain controller VM
 - Open VirtualBox Manager and click New.
-![VirtualBox Setup](C:\Users\aduhk\OneDrive\Desktop\Azure Security Training\Azure Labs\Active Directory\00environment-setup screenshots\01-dc01-name-iso.png)
+
 
 
 
